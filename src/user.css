@@ -1,0 +1,29 @@
+/* User.css */
+
+.card {
+  padding: 20px;
+  border: 2px solid gray;
+  width: 250px;
+  margin: 20px;
+  border-radius: 10px;
+  background-color: aqua;
+}
+
+.major {
+  color: green;
+}
+.Teen{
+    color : orange 
+}
+.minor {
+  color: red;
+}
+
+.highlight {
+  background-color: lightyellow;
+  border: 2px solid orange;
+}
+
+.container{
+  background-color: orange;
+}
